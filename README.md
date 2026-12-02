@@ -1,5 +1,9 @@
 # Tidy Byte Data Tools API
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/data-tools-api/blob/main/LICENSE)
+[![Tests](https://github.com/tidybytetools/data-tools-api/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/data-tools-api/actions/workflows/tests.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/data-tools-api/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/data-tools-api)
+
 A small HTTPS API that cleans messy data. Rapid (RapidAPI Hub) can proxy to it.
 
 It wraps the same code as our free lite tools on PyPI:

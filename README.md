@@ -16,7 +16,7 @@ It wraps the same code as our free lite tools on PyPI:
 
 Text PDFs only. No OCR. Uploads can be up to 8 MB. Files are processed and then discarded.
 
-Website: [https://tidybytetools.com](https://tidybytetools.com)
+Website: [https://tidybytetools.com](https://tidybytetools.com?utm_source=github&utm_medium=readme&utm_campaign=data-tools-api)
 
 ## Endpoints
 

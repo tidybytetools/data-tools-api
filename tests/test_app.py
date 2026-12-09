@@ -5,10 +5,10 @@ from pathlib import Path
 import pytest
 from fastapi.testclient import TestClient
 
-FIXTURES = Path("/workspace/products")
-RULED_PDF = FIXTURES / "pdf-table-pull-lite/tests/fixtures/ruled.pdf"
-HTML_FILE = FIXTURES / "doc2md-lite/tests/fixtures/returns-help.html"
-GUIDE_MD = (FIXTURES / "md-chunk-lite/tests/fixtures/guide.md").read_text(encoding="utf-8")
+FIXTURES = Path(__file__).parent / "fixtures"
+RULED_PDF = FIXTURES / "ruled.pdf"
+HTML_FILE = FIXTURES / "returns-help.html"
+GUIDE_MD = (FIXTURES / "guide.md").read_text(encoding="utf-8")
 
 SECRET = "test-proxy-secret-value"
 
@@ -155,7 +155,7 @@ def test_to_markdown_html_field(client):
 
 
 def test_to_markdown_pdf(client):
-    pdf = FIXTURES / "doc2md-lite/tests/fixtures/store-report.pdf"
+    pdf = FIXTURES / "store-report.pdf"
     with pdf.open("rb") as fh:
         res = client.post(
             "/v1/to-markdown",
